@@ -2,6 +2,10 @@
 
 A simple desktop app built with JavaFX, FXML, CSS, and SQLite to manage students, teachers, and grades.
 
+## Preview
+
+<video src="preview.mp4" controls width="100%"></video>
+
 ## Features
 
 - **Login Interface** — Authenticates users against the local SQLite database.
