@@ -4,7 +4,11 @@ A simple desktop app built with JavaFX, FXML, CSS, and SQLite to manage students
 
 ## Preview
 
-<video src="preview.mp4" controls width="100%"></video>
+
+
+https://github.com/user-attachments/assets/523870ca-4963-4b77-9e0f-30eaad991a64
+
+
 
 ## Features
 
